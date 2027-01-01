@@ -530,7 +530,7 @@ box.className='reading-player';
 const player=document.createElement('iframe');
 player.title=entry.r+' 오디오 바이블 · 유튜브 플레이어';
 const [first,...rest]=entry.a;
-player.src='https://www.youtube.com/embed/'+first+'?playsinline=1'+(rest.length?'&playlist='+rest.join(','):'');
+player.src='https://www.youtube.com/embed/'+first+'?playsinline=1'+(rest.length?'&playlist='+entry.a.join(','):'');
 player.referrerPolicy='strict-origin-when-cross-origin';
 player.allow='encrypted-media; picture-in-picture; fullscreen';
 player.allowFullscreen=true;
